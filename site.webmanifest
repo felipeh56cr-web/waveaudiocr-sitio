@@ -1,0 +1,14 @@
+{
+  "name": "WAVE AUDIO",
+  "short_name": "WAVE AUDIO",
+  "description": "Lighting · Sound · Experience — producción de eventos en Costa Rica",
+  "lang": "es-CR",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#060607",
+  "theme_color": "#060607",
+  "icons": [
+    { "src": "assets/brand/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
